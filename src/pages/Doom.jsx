@@ -4,7 +4,11 @@ import { IMG } from '../assets/images';
 
 export default function Doom() {
   const [filled, setFilled] = useState(false);
-  useEffect(() => { const t = setTimeout(() => setFilled(true), 150); return () => clearTimeout(t); }, []);
+  useEffect(() => {
+    const t = setTimeout(() => setFilled(true), 150);
+    return () => clearTimeout(t);
+  }, []);
+
   return (
     <div className="wrap">
       <p className="k">CLASSIFIED FILE // {doom.file}</p>
@@ -14,16 +18,23 @@ export default function Doom() {
         <div className="img scan"><img src={IMG['doom2.jpg']} alt="Doctor Doom in armour and a green hood, eyes glowing" /></div>
         <div className="panel">
           <h3>Threat intelligence</h3>
-          {doom.stats.map(s => (
+          {doom.stats.map((s) => (
             <div className="stat" key={s.label}>
               <div><span>{s.label}</span><span>{s.value}</span></div>
-              <s><i style={{ width: filled ? `${s.value}%` : 0 }} /></s>
+              <s role="progressbar" aria-label={s.label} aria-valuenow={s.value} aria-valuemin={0} aria-valuemax={100}>
+                <i style={{ width: filled ? `${s.value}%` : 0 }} />
+              </s>
             </div>
           ))}
         </div>
       </div>
       <div className="grid" style={{ marginTop: 40 }}>
-        {doom.cards.map(c => <div className="card" key={c.title}><h3>{c.title}</h3><p>{c.text}</p></div>)}
+        {doom.cards.map((c) => (
+          <div className="card" key={c.title}>
+            <h3>{c.title}</h3>
+            <p>{c.text}</p>
+          </div>
+        ))}
       </div>
     </div>
   );
