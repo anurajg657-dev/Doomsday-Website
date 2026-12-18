@@ -1,0 +1,47 @@
+[
+  {
+    "id": "earth-616",
+    "name": "Earth-616",
+    "description": "Main continuity. Stable for now.",
+    "color": "#20d66b",
+    "geometry": 2,
+    "geometryName": "octahedron",
+    "status": "STABLE"
+  },
+  {
+    "id": "earth-1610",
+    "name": "Earth-1610",
+    "description": "A harder, darker timeline with a different Avengers roster.",
+    "color": "#3aa0ff",
+    "geometry": 1,
+    "geometryName": "icosahedron-detail-1",
+    "status": "WATCH"
+  },
+  {
+    "id": "earth-10005",
+    "name": "Earth-10005",
+    "description": "A mutant-led reality where the X-Men hold the line.",
+    "color": "#ffc233",
+    "geometry": 0,
+    "geometryName": "icosahedron-detail-2",
+    "status": "UNSTABLE"
+  },
+  {
+    "id": "latveria-prime",
+    "name": "Latveria Prime",
+    "description": "Doom’s fortress state, ruled with iron discipline.",
+    "color": "#20d66b",
+    "geometry": 3,
+    "geometryName": "torus-knot",
+    "status": "LOCKED"
+  },
+  {
+    "id": "incursion-zero",
+    "name": "Incursion Zero",
+    "description": "A reality at the point of collapse.",
+    "color": "#ff3b3b",
+    "geometry": 0,
+    "geometryName": "icosahedron-detail-2",
+    "status": "CRITICAL"
+  }
+]

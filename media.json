@@ -1,0 +1,22 @@
+[
+  {
+    "key": "doom1",
+    "file": "doom1.jpg",
+    "caption": "Doom, hooded and burning green"
+  },
+  {
+    "key": "doom2",
+    "file": "doom2.jpg",
+    "caption": "Doom in armour"
+  },
+  {
+    "key": "hud",
+    "file": "hud.jpg",
+    "caption": "Command room"
+  },
+  {
+    "key": "portal",
+    "file": "portal.jpg",
+    "caption": "Multiverse portal"
+  }
+]

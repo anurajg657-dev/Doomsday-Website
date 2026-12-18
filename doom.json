@@ -1,0 +1,44 @@
+{
+  "name": "DOCTOR DOOM",
+  "file": "DOOM-001",
+  "stats": [
+    {
+      "label": "Intellect",
+      "value": 100
+    },
+    {
+      "label": "Sorcery",
+      "value": 92
+    },
+    {
+      "label": "Armour & technology",
+      "value": 96
+    },
+    {
+      "label": "Political power",
+      "value": 88
+    },
+    {
+      "label": "Mercy",
+      "value": 4
+    }
+  ],
+  "cards": [
+    {
+      "title": "History",
+      "text": "Born in Latveria, Victor von Doom turned a scarred past into a throne and a doctrine of order."
+    },
+    {
+      "title": "Abilities",
+      "text": "Genius-level engineering, mystic arts, and an armoured suit that doubles as a weapons platform."
+    },
+    {
+      "title": "Rivals",
+      "text": "Reed Richards above all, plus any hero who questions his rule."
+    },
+    {
+      "title": "Goal",
+      "text": "One world, one ruler. Doom calls it salvation."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "title": "DOOMSDAY — The Multiverse Is Falling",
+  "releaseDate": "12.18.26",
+  "trailerUrl": "https://youtu.be/Wb8Tq_HD4E8?si=I4p5XyNGxJBa7_7O",
+  "nav": [
+    {
+      "label": "HOME",
+      "hash": "home"
+    },
+    {
+      "label": "THE THREAT",
+      "hash": "doom"
+    },
+    {
+      "label": "HEROES",
+      "hash": "heroes"
+    },
+    {
+      "label": "MULTIVERSE",
+      "hash": "multiverse"
+    },
+    {
+      "label": "THEORIES",
+      "hash": "theories"
+    },
+    {
+      "label": "MEDIA",
+      "hash": "media"
+    },
+    {
+      "label": "ABOUT",
+      "hash": "about"
+    }
+  ],
+  "hero": {
+    "tag": "CLASSIFIED // 001 — MULTIVERSE THREAT DETECTED",
+    "line1": "THE MULTIVERSE",
+    "line2": "WILL FALL.",
+    "quote": "One destiny. Countless realities. One ruler.",
+    "cta": "ENTER THE DOOMSDAY FILES",
+    "hudLeft": "EARTH-616 // CLASSIFIED",
+    "hudRight": "THREAT LEVEL: CRITICAL"
+  },
+  "intel": [
+    {
+      "title": "Incursions accelerate",
+      "text": "Fan-tracked: reality breaches appear more often with each story. Step through one and nothing looks the same.",
+      "image": "vr-headset.jpg"
+    },
+    {
+      "title": "Heroes divided",
+      "text": "Avengers, X-Men and the Fantastic Four rarely share one battlefield. Doom may be the reason they have to.",
+      "image": "concept-art.jpg"
+    },
+    {
+      "title": "Trailer watch",
+      "text": "Watch the Doomsday trailer on YouTube.",
+      "image": null
+    }
+  ],
+  "disclaimer": "This site is not affiliated with, endorsed by or sponsored by Marvel Studios or Disney. All characters and related names belong to their owners."
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "captain-america",
+    "name": "Captain America",
+    "group": "Avengers",
+    "bio": "The soldier who refuses to kneel to anyone, Doom included."
+  },
+  {
+    "id": "iron-man",
+    "name": "Iron Man",
+    "group": "Avengers",
+    "bio": "Tony Stark, the billionaire inventor who built a powered suit in a cave and never stopped upgrading it."
+  },
+  {
+    "id": "thor",
+    "name": "Thor",
+    "group": "Avengers",
+    "bio": "God of Thunder and a frequent target of Doom’s ambition."
+  },
+  {
+    "id": "scarlet-witch",
+    "name": "Scarlet Witch",
+    "group": "Avengers",
+    "bio": "Wanda Maximoff bends reality with chaos magic and telekinesis. Few beings on Earth can match her raw power."
+  },
+  {
+    "id": "winter-soldier",
+    "name": "Winter Soldier",
+    "group": "Avengers",
+    "bio": "Bucky Barnes, Steve Rogers’ oldest friend, was turned into an assassin. Now he fights to make amends with a metal arm and deadly skill."
+  },
+  {
+    "id": "falcon",
+    "name": "Falcon",
+    "group": "Avengers",
+    "bio": "Sam Wilson, a former airman who flies in a wing suit. He carries the shield and the responsibility that comes with it."
+  },
+  {
+    "id": "vision",
+    "name": "Vision",
+    "group": "Avengers",
+    "bio": "A synthetic being with a calm mind. He can shift his density, fly and fire energy beams."
+  },
+  {
+    "id": "black-panther",
+    "name": "Black Panther",
+    "group": "Avengers",
+    "bio": "Protector of Wakanda, a rival monarch to Latveria."
+  },
+  {
+    "id": "spider-man",
+    "name": "Spider-Man",
+    "group": "Avengers",
+    "bio": "Quick, stubborn and impossible to scare off."
+  },
+  {
+    "id": "professor-x",
+    "name": "Professor X",
+    "group": "X-Men",
+    "bio": "Telepath and founder of the school for mutants."
+  },
+  {
+    "id": "magneto",
+    "name": "Magneto",
+    "group": "X-Men",
+    "bio": "Master of magnetism with his own idea of order."
+  },
+  {
+    "id": "storm",
+    "name": "Storm",
+    "group": "X-Men",
+    "bio": "Weather-wielding leader of the X-Men."
+  },
+  {
+    "id": "mister-fantastic",
+    "name": "Mister Fantastic",
+    "group": "Fantastic Four",
+    "bio": "Reed Richards, genius and Doom’s oldest rival."
+  },
+  {
+    "id": "invisible-woman",
+    "name": "Invisible Woman",
+    "group": "Fantastic Four",
+    "bio": "Sue Storm, force-field expert and the team’s anchor."
+  },
+  {
+    "id": "human-torch",
+    "name": "Human Torch",
+    "group": "Fantastic Four",
+    "bio": "Johnny Storm, fire in flight."
+  },
+  {
+    "id": "the-thing",
+    "name": "The Thing",
+    "group": "Fantastic Four",
+    "bio": "Ben Grimm, rock-skinned and loyal."
+  },
+  {
+    "id": "deadpool",
+    "name": "Deadpool",
+    "group": "Deadpool & Wolverine",
+    "bio": "Wade Wilson, the mercenary with a mouth. He heals from nearly anything, fights with swords and guns, and talks to the audience."
+  },
+  {
+    "id": "wolverine",
+    "name": "Wolverine",
+    "group": "Deadpool & Wolverine",
+    "bio": "Logan has adamantium claws and a rapid healing factor. He is a gruff survivor with a long memory."
+  },
+  {
+    "id": "star-lord",
+    "name": "Star-Lord",
+    "group": "Guardians of the Galaxy",
+    "bio": "Peter Quill, a half-human outlaw who leads the Guardians with a mixtape and a plan that mostly works."
+  },
+  {
+    "id": "gamora",
+    "name": "Gamora",
+    "group": "Guardians of the Galaxy",
+    "bio": "A deadly warrior trained from childhood, now fighting for her own choices."
+  },
+  {
+    "id": "drax",
+    "name": "Drax",
+    "group": "Guardians of the Galaxy",
+    "bio": "Drax the Destroyer is strong and blunt, and he takes every word literally."
+  },
+  {
+    "id": "rocket",
+    "name": "Rocket",
+    "group": "Guardians of the Galaxy",
+    "bio": "A genetically engineered raccoon, brilliant with weapons and machines, with a temper to match."
+  },
+  {
+    "id": "groot",
+    "name": "Groot",
+    "group": "Guardians of the Galaxy",
+    "bio": "A tree-like being who grows, shields his friends and says only three words."
+  },
+  {
+    "id": "mantis",
+    "name": "Mantis",
+    "group": "Guardians of the Galaxy",
+    "bio": "An empath who senses and soothes the feelings of others."
+  },
+  {
+    "id": "nebula",
+    "name": "Nebula",
+    "group": "Guardians of the Galaxy",
+    "bio": "A cyborg warrior who left a brutal past to stand with the Guardians."
+  }
+]
