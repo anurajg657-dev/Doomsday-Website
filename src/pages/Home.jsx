@@ -7,7 +7,10 @@ export default function Home() {
     <>
       <div className="hero">
         <p className="tag">{hero.tag}</p>
-        <h1 className="glitch" data-t={hero.line1}>{hero.line1}<em>{hero.line2}</em></h1>
+        <h1>
+          <span className="glitch" data-t={hero.line1}>{hero.line1}</span>
+          <em>{hero.line2}</em>
+        </h1>
         <p className="quote">{hero.quote}</p>
         <a className="btn" href="#doom">{hero.cta}</a>
         <div className="foot-hud"><span>{hero.hudLeft}</span><span>{hero.hudRight}</span></div>
@@ -38,9 +41,9 @@ export default function Home() {
       <div className="wrap" style={{ paddingTop: 0 }}>
         <p className="k">LATEST INTELLIGENCE</p><h2>Three signals worth tracking.</h2>
         <div className="intel">
-          {intel.map(i => (
+          {intel.map((i) => (
             <div className="ic" key={i.title}>
-              {i.image ? <img src={IMG[i.image]} alt={i.title} /> : <div className="play"><i /></div>}
+              {i.image ? <img src={IMG[i.image]} alt={i.title} /> : <div className="play" aria-hidden="true"><i /></div>}
               <div>
                 <h3>{i.title}</h3><p>{i.text}</p>
                 {!i.image && <a className="btn" href={site.trailerUrl} target="_blank" rel="noopener noreferrer">WATCH ON YOUTUBE</a>}
